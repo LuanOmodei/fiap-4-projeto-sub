@@ -1,0 +1,36 @@
+{
+  "vehicles": [
+    {
+      "id": "1",
+      "placa": "ABC1234",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "ano": 2020,
+      "cor": "Prata"
+    },
+    {
+      "id": "2",
+      "placa": "DEF5678",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "ano": 2021,
+      "cor": "Preto"
+    },
+    {
+      "id": "3",
+      "placa": "GHI9012",
+      "marca": "Ford",
+      "modelo": "Fusion",
+      "ano": 2019,
+      "cor": "Branco"
+    },
+    {
+      "id": "264f",
+      "placa": "ABC1235",
+      "marca": "Ford",
+      "modelo": "KA",
+      "ano": 2021,
+      "cor": "Branco"
+    }
+  ]
+}
